@@ -1,0 +1,9 @@
+# runtime folders / generated files
+teacher_images/
+data/
+__pycache__/
+*.pyc
+.venv/
+.env
+build/
+dist/
